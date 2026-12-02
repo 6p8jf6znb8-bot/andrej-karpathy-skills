@@ -64,6 +64,14 @@
       "source": "mattpocock/skills",
       "sourceType": "github"
     },
+    "figma": {
+      "commit": "3559702f5ea99e41e8505b60c25ae1c06cfffac8",
+      "computedHash": "8b33ef0be9ae3900b94dc6ad05b592bb8be200b1ca2b70ae74b615945f4419b2",
+      "installMode": "copy",
+      "skillPath": "skills/figma/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
     "git-guardrails-claude-code": {
       "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "computedHash": "7aa92e9d469c6cd0b24ed8accb2e4be681c44c1524d71604c06b4055b7b56482",
@@ -104,6 +112,30 @@
       "source": "mattpocock/skills",
       "sourceType": "github"
     },
+    "hyperframes": {
+      "commit": "3559702f5ea99e41e8505b60c25ae1c06cfffac8",
+      "computedHash": "f49e5cd6cfa7f154fe5917bc67c0634f8dd72a0a6a3eccc97fbfafb4b6234a6b",
+      "installMode": "copy",
+      "skillPath": "skills/hyperframes/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "hyperframes-cli": {
+      "commit": "3559702f5ea99e41e8505b60c25ae1c06cfffac8",
+      "computedHash": "71b5c2de43d5eacaa26d0860540430c006c946164991a227bbddf8dcdd243fd0",
+      "installMode": "copy",
+      "skillPath": "skills/hyperframes-cli/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "hyperframes-registry": {
+      "commit": "3559702f5ea99e41e8505b60c25ae1c06cfffac8",
+      "computedHash": "8d9e1402bb396199a727c7bc7507f4fdfea099d082ef0049e1a259545ce98f1f",
+      "installMode": "copy",
+      "skillPath": "skills/hyperframes-registry/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
     "implement": {
       "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "computedHash": "43dc4210365127ca186694fea36940df3dd4d185a39c2b7eea8b1eeb9d730be6",
@@ -134,6 +166,14 @@
       "installMode": "copy",
       "skillPath": "skills/in-progress/loop-me/SKILL.md",
       "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "media-use": {
+      "commit": "3559702f5ea99e41e8505b60c25ae1c06cfffac8",
+      "computedHash": "251986dc3d16275ff87c88f31909bd8eef4aa3aee40415e0ec4a87e65f42b784",
+      "installMode": "copy",
+      "skillPath": "skills/media-use/SKILL.md",
+      "source": "heygen-com/hyperframes",
       "sourceType": "github"
     },
     "migrate-to-shoehorn": {
@@ -168,6 +208,14 @@
       "source": "mattpocock/skills",
       "sourceType": "github"
     },
+    "remotion-to-hyperframes": {
+      "commit": "3559702f5ea99e41e8505b60c25ae1c06cfffac8",
+      "computedHash": "9fe6e78f8a3730a6365cf27127e393b75de28b70f1958595fe423f2b5fd2866e",
+      "installMode": "copy",
+      "skillPath": "skills/remotion-to-hyperframes/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
     "research": {
       "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "computedHash": "7662666af51f8b1672ed7d88360d4b82656da21bb7b11c49e956eeb3036b85d5",
@@ -182,6 +230,14 @@
       "installMode": "copy",
       "skillPath": "skills/engineering/retro/SKILL.md",
       "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "reverse-any-video": {
+      "commit": "3559702f5ea99e41e8505b60c25ae1c06cfffac8",
+      "computedHash": "629189d5276f0611af7be5de4dca269fe26bac207ed978bb43e2235f5f0fb9ad",
+      "installMode": "copy",
+      "skillPath": "skills/reverse-any-video/SKILL.md",
+      "source": "heygen-com/hyperframes",
       "sourceType": "github"
     },
     "scaffold-exercises": {
@@ -216,12 +272,28 @@
       "source": "mattpocock/skills",
       "sourceType": "github"
     },
+    "slideshow": {
+      "commit": "3559702f5ea99e41e8505b60c25ae1c06cfffac8",
+      "computedHash": "b0c3701a36602b39c169cbcbde5918e8c0f5dcadf93535d55f0578deb445f24d",
+      "installMode": "copy",
+      "skillPath": "skills/slideshow/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
     "software-factory": {
       "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "computedHash": "2b1ea5b8cd7d5c122f1503c71326a231791908d4f0aa107f1cec57bb6255e118",
       "installMode": "copy",
       "skillPath": "skills/in-progress/software-factory/SKILL.md",
       "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "style-sampling": {
+      "commit": "3559702f5ea99e41e8505b60c25ae1c06cfffac8",
+      "computedHash": "2bfbe82c8a15f38ad5f9ce83d06f22e22aaedf3036100c6735aef25ea8e39663",
+      "installMode": "copy",
+      "skillPath": "skills/style-sampling/SKILL.md",
+      "source": "heygen-com/hyperframes",
       "sourceType": "github"
     },
     "tdd": {
