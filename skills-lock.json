@@ -160,6 +160,14 @@
       "source": "mattpocock/skills",
       "sourceType": "github"
     },
+    "hallmark": {
+      "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "computedHash": "e5d4ee5cf0af2dcc81a23ef49b587fbfd71236ff9f9df9da12d3bf347e26e572",
+      "installMode": "copy",
+      "skillPath": "skills/hallmark/SKILL.md",
+      "source": "nutlope/hallmark",
+      "sourceType": "github"
+    },
     "handoff": {
       "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "computedHash": "f60a2c3688379b7a306b3a7b8dd4120eab39da44c74fa2cb62d6424935f04aa7",
