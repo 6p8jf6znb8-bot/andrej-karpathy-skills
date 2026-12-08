@@ -40,7 +40,7 @@ Copy it and replace the content. Keep its CSS, its section order and its white l
 
 ## House rules (the user's standing preferences)
 
-- White background everywhere, including the masthead and the stat cards. Only the matches table header stays black, with lime text.
+- White background everywhere, including the masthead, the stat cards and the matches table header (dark text, grey rule underneath).
 - Lime text is unreadable on white: use `--green:#3f6f00` for numbers, the subtitle and ready tags.
 - Do not name teams that did not attend. Write «لم يحضر» in their cell and count them only.
 - Leave out documentation remarks on the match sheets: empty camera tags, missing signatures and the like. Also leave out the attendance note box, unless the user asks for them.
