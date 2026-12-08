@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تقرير زيارة ميدانية – كرة القدم – نادي العين للرجبي – 08 ديسمبر 2026</title>
+<meta name="claude:search" content="Field visit report in Arabic for a school football tournament day at a rugby club venue. Dark page with info cards, a matches table, readiness checklist with status tags, photo gallery, recommendations and a yellow summary box. Also called an inspection report or site visit report.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;700&family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff; --mast:#000; --panel:#f6f6f8; --line:#e1e1e8;
+  --text:#14141a; --muted:#5d5d6e; --green:#3f6f00;
+  --lime:#c6f432; --amber:#ffb020; --red:#ff5a5a; --yellow:#f4e76a;
+  --display:"Tajawal","Noto Kufi Arabic",system-ui,sans-serif;
+  --body:"Noto Kufi Arabic","Tajawal",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:var(--body);font-size:15px;line-height:1.75;color-scheme:light}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px 48px}
+.mast{background:var(--mast);margin:0 -16px;padding:22px 24px 26px;border-bottom:1px solid var(--line)}
+.mast-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.pill{background:var(--yellow);color:#14140c;font-family:var(--display);font-weight:800;font-size:14px;border-radius:999px;padding:6px 16px}
+.date{color:var(--muted);font-family:var(--display);font-size:14px;font-variant-numeric:tabular-nums}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(26px,4.4vw,38px);line-height:1.25;margin:18px 0 6px;text-wrap:balance}
+.sub{margin:0;color:var(--lime);font-family:var(--display);font-weight:700;font-size:17px;text-wrap:balance}
+h2{font-family:var(--display);font-weight:800;font-size:22px;line-height:1.3;margin:34px 0 12px;text-wrap:balance}
+section{margin-top:4px}
+.cards4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.card .k{color:var(--muted);font-size:12.5px}
+.card .v{font-family:var(--display);font-weight:800;font-size:20px;line-height:1.3}
+.card .v.lime{color:var(--lime)}
+.card .s{color:var(--muted);font-size:12.5px;line-height:1.5}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+.stat{border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:4px;min-width:0;background:var(--panel)}
+.stat .k{font-size:13px}
+.stat .n{font-family:var(--display);font-weight:800;font-size:30px;line-height:1.2;font-variant-numeric:tabular-nums}
+.stat .s{font-size:12.5px;color:var(--muted)}
+.stat.lime .n{color:var(--lime)}
+.stat.black{background:#000}
+.stat.amber{border-color:#5a4316}
+.stat.amber .n{color:var(--amber)}
+.intro{color:var(--muted);margin:0 0 12px}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+table{width:100%;border-collapse:collapse;min-width:620px}
+th{background:#000;color:var(--lime);font-family:var(--display);font-weight:700;font-size:13.5px;text-align:right;padding:10px 12px}
+td{padding:12px;border-top:1px solid var(--line);vertical-align:top;font-size:14px}
+td.c,th.c{text-align:center}
+.tag{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12.5px;font-weight:700;white-space:nowrap}
+.tag.lime{background:rgba(198,244,50,.14);color:var(--lime)}
+.tag.amber{background:rgba(255,176,32,.14);color:var(--amber)}
+.tag.red{background:rgba(255,90,90,.14);color:var(--red)}
+.legend{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin:0 0 12px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:6px;vertical-align:middle}
+.dot.lime{background:var(--lime)}
+.dot.amber{background:var(--amber)}
+.dot.red{background:var(--red)}
+.ready-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.item{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.item-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.item-h strong{font-family:var(--display);font-size:16px;font-weight:700;flex:1 1 auto}
+.ic{flex:0 0 auto;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--lime);color:#0b0b0f;font-size:13px;font-weight:800}
+.ic.amber{background:var(--amber)}
+.item p{margin:0;color:var(--muted);font-size:14px}
+.note{background:rgba(255,176,32,.08);border:1px solid var(--amber);border-radius:12px;padding:14px 16px;margin-top:12px}
+.note strong{color:var(--amber);font-family:var(--display);font-size:16px}
+.note p{margin:6px 0 0;font-size:14px}
+.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+figure img{display:block;width:100%;height:220px;object-fit:cover}
+figcaption{padding:10px 12px;color:var(--muted);font-size:13px;line-height:1.6}
+.recs{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.recs li{display:flex;gap:12px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.num{flex:0 0 auto;width:30px;height:30px;border-radius:8px;background:var(--lime);color:#0b0b0f;display:grid;place-items:center;font-family:var(--display);font-weight:800}
+.recs p{margin:0;font-size:14.5px}
+.recs .pri{display:block;margin-top:4px;font-size:12.5px;color:var(--muted)}
+.recs .pri b{color:var(--amber)}
+.closing{background:var(--yellow);color:#14140c;border-radius:12px;padding:18px 20px;margin-top:34px}
+.closing h2{margin:0 0 6px;color:#14140c;font-size:20px}
+.closing p{margin:0;font-size:14.5px}
+@media (max-width:640px){
+  .cards4{grid-template-columns:repeat(2,1fr)}
+  .cards3{grid-template-columns:1fr}
+  .ready-grid,.photos{grid-template-columns:1fr}
+  .mast{padding:20px 16px 22px}
+}
+/* White background: dark-on-light overrides */
+.mast{background:#fff;color:var(--text);border-bottom:1px solid var(--line)}
+.mast .date{color:var(--muted)}
+.sub{color:var(--green)}
+.card .v.lime,.stat.lime .n{color:var(--green)}
+.stat.black{background:var(--panel);color:var(--text);border-color:var(--line)}
+.stat.black .s{color:var(--muted)}
+th{color:var(--lime)}
+.tag.lime{background:#e9f7c4;color:var(--green)}
+.tag.amber{background:#fff0d1;color:#8a5200}
+.tag.red{background:#ffe1e1;color:#b42318}
+.recs .pri b{color:#8a5200}
+.closing{border:1px solid #e2d24a}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="mast">
+    <div class="mast-top">
+      <span class="pill">تقرير زيارة ميدانية</span>
+      <span class="date">الثلاثاء 08 ديسمبر 2026 · مباريات الساعة 17:00</span>
+    </div>
+    <h1>بطولة أبوظبي للألعاب الرياضية المدرسية</h1>
+    <p class="sub">كرة القدم (ناشئين · بنين · دور المجموعات) · نادي العين للرجبي – العين</p>
+  </header>
+
+  <section class="cards4" aria-label="بيانات الزيارة">
+    <div class="card"><span class="k">الرياضة</span><span class="v">كرة القدم</span><span class="s">Junior Varsity · بنين</span></div>
+    <div class="card"><span class="k">الموقع</span><span class="v">نادي العين للرجبي</span><span class="s">الملاعب الخارجية 4 و7 و8</span></div>
+    <div class="card"><span class="k">الكادر الإداري</span><span class="v lime">متوفرون</span><span class="s">المشغلون والحكام</span></div>
+    <div class="card"><span class="k">التغطية الطبية</span><span class="v lime">متوفرة</span><span class="s">سيارة إسعاف · مسعف · حقائب إسعاف</span></div>
+  </section>
+
+  <section class="cards3" style="grid-template-columns:repeat(2,minmax(0,1fr))" aria-label="أرقام الزيارة">
+    <div class="stat lime"><span class="k">مباريات أُقيمت</span><span class="n">2</span><span class="s">من أصل 3 مباريات مجدولة</span></div>
+    <div class="stat black"><span class="k">كاميرات الذكاء الاصطناعي</span><span class="n">2</span><span class="s">عند خط منتصف الملعب</span></div>
+  </section>
+
+  <section>
+    <h2>المباريات</h2>
+    <p class="intro">جُدولت 3 مباريات الساعة 17:00، أُقيمت منها مباراتان، ولم تُقم مباراة الملعب 7 لعدم حضور أحد الفريقين.</p>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th class="c">رقم المباراة</th>
+            <th class="c">الملعب</th>
+            <th>المدرسة (أ)</th>
+            <th>المدرسة (ب)</th>
+            <th class="c">النتيجة</th>
+            <th class="c">الحالة</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="c">109780</td>
+            <td class="c">4</td>
+            <td>مدرسة الإمارات فالكون الدولية الخاصة</td>
+            <td>مدرسة العين جونيورز</td>
+            <td class="c">1–3<br><span style="color:var(--muted);font-size:12.5px">الشوط الأول</span></td>
+            <td class="c"><span class="tag lime">جارية</span></td>
+          </tr>
+          <tr>
+            <td class="c">117054</td>
+            <td class="c">8</td>
+            <td>أكاديمية الخليج الدولية الخاصة</td>
+            <td style="color:var(--muted)">لم يحضر</td>
+            <td class="c">3–0</td>
+            <td class="c"><span class="tag red">عدم حضور (ب)</span></td>
+          </tr>
+          <tr>
+            <td class="c">117057</td>
+            <td class="c">7</td>
+            <td>مدرسة دار الهدى الإسلامية</td>
+            <td style="color:var(--muted)">لم يحضر</td>
+            <td class="c">—</td>
+            <td class="c"><span class="tag red">لم تُقم · عدم حضور (ب)</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>جاهزية الموقع والتشغيل</h2>
+    <div class="legend"><span><span class="dot lime"></span>جاهز</span><span><span class="dot amber"></span>متابعة</span><span><span class="dot red"></span>عالي الأهمية</span></div>
+    <div class="ready-grid">
+      <div class="item"><div class="item-h"><span class="ic">✓</span><strong>المشغلون</strong><span class="tag lime">جاهز</span></div><p>فريق التشغيل متواجد في نقطة الخدمة بجوار الملاعب، ويعمل على الأجهزة اللوحية.</p></div>
+      <div class="item"><div class="item-h"><span class="ic">✓</span><strong>الحكام</strong><span class="tag lime">جاهز</span></div><p>حكم بالزي الأصفر يدير المباراة الجارية، والحكام متواجدون في الملاعب.</p></div>
+      <div class="item"><div class="item-h"><span class="ic">✓</span><strong>اللاعبون</strong><span class="tag lime">جاهز</span></div><p>الفرق حاضرة بالأطقم والصدريات الملونة، باستثناء فريقين لم يحضرا.</p></div>
+      <div class="item"><div class="item-h"><span class="ic">✓</span><strong>المسعفون</strong><span class="tag lime">جاهز</span></div><p>مسعف من شركة Advance Ambulance Services في نقطة الخدمة، ومعه حقائب الإسعافات الأولية والقفازات الطبية وصندوق تبريد.</p></div>
+      <div class="item"><div class="item-h"><span class="ic">✓</span><strong>سيارة الإسعاف</strong><span class="tag lime">جاهز</span></div><p>سيارة إسعاف (B12) تابعة لشركة Advance Ambulance Services متوقفة عند الموقع طوال الزيارة.</p></div>
+      <div class="item"><div class="item-h"><span class="ic">✓</span><strong>كاميرات الذكاء الاصطناعي</strong><span class="tag lime">جاهز</span></div><p>كاميرتان مثبتتان على حاملين مرتفعين عند خط منتصف الملعب، وتغطيان الملعب كاملاً.</p></div>
+      <div class="item"><div class="item-h"><span class="ic">✓</span><strong>هوية البطولة</strong><span class="tag lime">جاهز</span></div><p>لوحات «منطقة المنافسة» و«منطقة إنزال ركاب الحافلات» وأعلام البطولة ظاهرة عند المدخل وعلى السياج.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>صور من الزيارة</h2>
+    <div class="photos">
+      <figure><img src="photos/p1.jpg" alt="مباراة كرة قدم جارية بين فريقين بالأطقم الداكنة والصدريات الزرقاء والحكم بالزي الأصفر"><figcaption>مباراة جارية والحكم بالزي الأصفر في منتصف الملعب</figcaption></figure>
+      <figure><img src="photos/p2.jpg" alt="كاميرتان مثبتتان على حاملين مرتفعين عند خط منتصف الملعب"><figcaption>كاميرتا الذكاء الاصطناعي عند خط منتصف الملعب</figcaption></figure>
+      <figure><img src="photos/p3.jpg" alt="مسعف من شركة Advance Ambulance Services بجوار طاولة عليها حقائب إسعاف وقفازات طبية"><figcaption>المسعف في نقطة الخدمة مع حقائب الإسعافات الأولية</figcaption></figure>
+      <figure><img src="photos/p4.jpg" alt="سيارة إسعاف بيضاء وزرقاء تحمل الرمز B12"><figcaption>سيارة الإسعاف (B12) تابعة لشركة Advance Ambulance Services</figcaption></figure>
+      <figure><img src="photos/p5.jpg" alt="لوحة منطقة المنافسة مع أعلام البطولة عند السياج"><figcaption>لوحة «منطقة المنافسة» وأعلام البطولة عند مدخل الملاعب</figcaption></figure>
+      <figure><img src="photos/p6.jpg" alt="لوحة منطقة إنزال ركاب الحافلات مع علم البطولة"><figcaption>لوحة «منطقة إنزال ركاب الحافلات»</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>التوصيات</h2>
+    <ol class="recs">
+      <li><span class="num">1</span><p>رفع حالتَي عدم الحضور في المباراتين 117054 و117057 إلى لجنة المسابقة لاعتماد النتائج.<span class="pri">الأولوية: <b>متوسطة</b></span></p></li>
+    </ol>
+  </section>
+
+  <section class="closing">
+    <h2>الخلاصة</h2>
+    <p>زيارة نادي العين للرجبي لمباريات كرة القدم (ناشئين · بنين) يوم الثلاثاء 08 ديسمبر 2026. المشغلون والحكام واللاعبون والمسعف وسيارة الإسعاف وكاميرات الذكاء الاصطناعي متوفرون جميعاً، واللوحات الإرشادية وأعلام البطولة ظاهرة. أُقيمت مباراتان من أصل 3 مجدولة: واحدة جارية (1–3 في الشوط الأول)، وواحدة انتهت 3–0 لعدم حضور أحد الفريقين، ولم تُقم مباراة الملعب 7 لعدم حضور أحد الفريقين.</p>
+  </section>
+</main>
+</body>
+</html>
