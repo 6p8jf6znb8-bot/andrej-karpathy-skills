@@ -104,6 +104,14 @@
       "source": "anthropics/skills",
       "sourceType": "github"
     },
+    "docx": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "20881307726dc87b9a1b0b2f9770ae869c2753081faedb5f89249d89a94e30a2",
+      "installMode": "copy",
+      "skillPath": "skills/docx/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
     "domain-modeling": {
       "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "computedHash": "ac7f5e4da794edf7939deeef09bce56c3e5d24de32d63c04eea2b8adb8b05880",
@@ -272,12 +280,28 @@
       "source": "mattpocock/skills",
       "sourceType": "github"
     },
+    "pdf": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "c9c58ce1e1c334d4beb50dfe97aee27aee1d074aed17b3aa1df03b8982028200",
+      "installMode": "copy",
+      "skillPath": "skills/pdf/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
     "perfect-docs": {
       "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "computedHash": "6221bc87297bacbee693f46d6bb081b5e385ede64017c66a6b40dddddf4ffddf",
       "installMode": "copy",
       "skillPath": "skills/in-progress/perfect-docs/SKILL.md",
       "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "pptx": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "e3c37c284de3a271a7e135d0cea5ead7cfaf002b83719d72e958963ccc5dd52f",
+      "installMode": "copy",
+      "skillPath": "skills/pptx/SKILL.md",
+      "source": "anthropics/skills",
       "sourceType": "github"
     },
     "pr": {
@@ -606,6 +630,14 @@
       "installMode": "copy",
       "skillPath": "skills/in-progress/writing-shape/SKILL.md",
       "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "xlsx": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "5100b54957a73ce2cb55933b224a483793f5f71555a181f287f43f94a9c1e149",
+      "installMode": "copy",
+      "skillPath": "skills/xlsx/SKILL.md",
+      "source": "anthropics/skills",
       "sourceType": "github"
     }
   },
