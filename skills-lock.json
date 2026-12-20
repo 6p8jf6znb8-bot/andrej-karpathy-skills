@@ -8,6 +8,14 @@
       "source": "anthropics/skills",
       "sourceType": "github"
     },
+    "agent-wrapped": {
+      "commit": "ea3bb3330feb6de81294c544c54417e3dde55a96",
+      "computedHash": "f7dfda61e52f7bfd5da141ffe83efa83565f27c9b686bdd794fe4b7d47bcc382",
+      "installMode": "copy",
+      "skillPath": "skills/community/agent-wrapped/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
     "algorithmic-art": {
       "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
       "computedHash": "4a85abfeaa09f2dd2c4b76c85d57b65f61dc10d55c3cca245989cee8897c2be5",
