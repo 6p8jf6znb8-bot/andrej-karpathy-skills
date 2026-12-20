@@ -21,6 +21,7 @@ A `--json` result may carry `_meta.updateNotice`: a newer HyperFrames release is
 | Read a project | `info`, `compositions`, `timeline --json`, `docs <topic>` |
 | Check it | `lint` while writing; `check --json` as the gate (lint, runtime, layout, contrast) |
 | Look at it | `snapshot` (`--at <t,…>`, `--range START,END`, `--composition <id>`, `--zoom`, `--angle`, `--against <video>`), `keyframes`, `compare`, `audio` |
+| Measure footage, never by eye | `measure face`, `hands`, `ink`, `cuts`, `events`, `frames` (`--every`), `extract` |
 | Edit the timeline | `timeline` with `move`, `trim`, `split`, `set`, `duplicate`, `delete`, `apply`, `undo`, `ids` |
 | Reuse | `catalog`, `add` (`/hyperframes-registry`) |
 | Media and sound | `media-treatment`, `grade-compare`, `remove-background`, `tts`, `transcribe`, `beats`, `normalize-audio` (`/media-use`) |
@@ -29,8 +30,6 @@ A `--json` result may carry `_meta.updateNotice`: a newer HyperFrames release is
 | Upkeep | `doctor`, `browser`, `upgrade`, `usage`, `clean`, `feedback`, `memory` |
 
 `captions` is not a command: run `transcribe`, then read ../hyperframes/references/captions.md.
-
-`validate`, `inspect` and `layout` are deprecated aliases of `check`; `events` is skills' own telemetry. Don't run them.
 
 ## The loop
 
@@ -82,7 +81,7 @@ After a verified render, send one `feedback --rating`, plus a report for anythin
 | Unusual codec looks blank | Keep `--proxy` on (the default) |
 | Render slow on Linux | The summary's second line says `screenshot` + `software gpu`: the slow path |
 | `capture` fails or writes `BLOCKED.md` | Take nothing from its partial files; retry into a new `-o` folder |
-| Disk tight | `clean --dry-run`, then `clean`; never delete `.hyperframes` (it holds history) |
+| Disk tight | `clean --dry-run`, `clean`; `--global` for all projects; keep `.hyperframes` |
 
 ## References
 
