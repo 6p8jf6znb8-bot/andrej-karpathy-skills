@@ -408,6 +408,14 @@
       "source": "heygen-com/hyperframes",
       "sourceType": "github"
     },
+    "i-have-adhd": {
+      "commit": "658a9d0ff51e087300d864d8fa3569426337f997",
+      "computedHash": "ed8a5a24b2cdcb2097e582aea04729f82bef426401428f0a0bf5364606ca793d",
+      "installMode": "copy",
+      "skillPath": "skills/i-have-adhd/SKILL.md",
+      "source": "ayghri/i-have-adhd",
+      "sourceType": "github"
+    },
     "idea-refine": {
       "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "computedHash": "f93acea3b4a197e2fda976bc9b7aa1aafedfd819fe190c7b33e70eaf745820fb",
