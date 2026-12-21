@@ -536,6 +536,14 @@
       "source": "addyosmani/agent-skills",
       "sourceType": "github"
     },
+    "planning-with-files": {
+      "commit": "3cc19dff50082b3e3bb79b92a48393ce1fcb91ce",
+      "computedHash": "326cbec8ff9637d944992aa33069659ac0e435ce409a4bf3fb4f6b94c2ea5661",
+      "installMode": "copy",
+      "skillPath": "skills/planning-with-files/SKILL.md",
+      "source": "OthmanAdi/planning-with-files",
+      "sourceType": "github"
+    },
     "ponytail": {
       "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
       "computedHash": "56d72677aca02689ac89bd48734e8c19b40ab86716d1257eaf5f1238b43cda6b",
