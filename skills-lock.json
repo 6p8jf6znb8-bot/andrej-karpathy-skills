@@ -40,6 +40,22 @@
       "source": "addyosmani/agent-skills",
       "sourceType": "github"
     },
+    "archify": {
+      "commit": "fdca69ddb12499a0f1c9264f1857a8410bf3df49",
+      "computedHash": "781b27b972a6b0ef71328ebf8e0134861b26d61e26adcb31e80132b65bf7b0d1",
+      "installMode": "copy",
+      "skillPath": "archify/SKILL.md",
+      "source": "tt-a1i/archify",
+      "sourceType": "github"
+    },
+    "archify-pr": {
+      "commit": "fdca69ddb12499a0f1c9264f1857a8410bf3df49",
+      "computedHash": "ec256aabfb38118271e0b66866444f77a00c014e891f4a0d6c823a0b12e6b0f3",
+      "installMode": "copy",
+      "skillPath": "archify-pr/SKILL.md",
+      "source": "tt-a1i/archify",
+      "sourceType": "github"
+    },
     "ask-matt": {
       "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "computedHash": "e653ea2535f029528ffbc15f3380a530b860c330dcae274199b4132b2adcd877",
